@@ -18,4 +18,4 @@ Run every script from the repo root.
 ## Folders
 
 - `original/`: authors' datasets, evaluation questions and paper (code is in the GitHub repo above)
-- `data/runs/`: training runs, answers, logs (not tracked by git)
+- `data/`: training runs, answers, logs (not tracked by git)
